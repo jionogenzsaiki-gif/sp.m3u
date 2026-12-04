@@ -1,0 +1,319 @@
+#EXTM3U
+
+#EXTINF:-1 group-logo="https://i.imgur.com/GpneOpa.png"
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GpneOpa.png" group-title="INFORMASI",PLAYLIST SPORTS FREE
+http://tv.cloudcdn.me:80/live.php
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GpneOpa.png" group-title="INFORMASI",HARAP GUNAKAN DENGAN BIJAK!
+http://tv.cloudcdn.me:80/live.php
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GpneOpa.png" group-title="INFORMASI",ENJOY, SELAMAT MENONTON
+http://tv.cloudcdn.me:80/live.php
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QzJ4ddH.png" group-title="PT",DAZN 1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_elevensport1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QzJ4ddH.png" group-title="PT",DAZN 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_elevensport2/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QzJ4ddH.png" group-title="PT",DAZN 3
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_elevensport3/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QzJ4ddH.png" group-title="PT",DAZN 4
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_elevensport4/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wrrkPvF.png" group-title="UK",TNT SPORTS 1 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bts1/tracks-v3a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wrrkPvF.png" group-title="UK",TNT SPORTS 2 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bts2/tracks-v3a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wrrkPvF.png" group-title="UK",TNT SPORTS 3 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bts3/tracks-v3a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wrrkPvF.png" group-title="UK",TNT SPORTS 4 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bts4/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS FOOTBALL HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssfb/tracks-v3a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS PREMIER LEAGUE HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssepl/tracks-v3a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS MAIN EVENT HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssmain/tracks-v3a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS PLUS HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssplus/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS F1 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssf1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS ARENA HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssarena/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS ACTION HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssaction/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS TENNIS HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_sstennis/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS GOLF HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssgolf/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS CRICKET HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_sscricket/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS RACING HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssracing/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS MIX HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssmix/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AFUma0I.png" group-title="UK",SKY SPORTS NEWS HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_ssnews/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UZ5nzib.png" group-title="UK",PREMIER SPORTS 1 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_premiersports1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UZ5nzib.png" group-title="UK",PREMIER SPORTS 2 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_premiersports2/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IKYXS3M.png" group-title="UK",MUTV
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_mutv/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aaBQJLJ.png" group-title="UK",LFCTV
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_lfctv/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/w5eCHC2.png" group-title="US",FS1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/us_fs1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/w5eCHC2.png" group-title="US",FS1 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uiUM0Na.png" group-title="US",FS2 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/us_fs2/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nSRqxnX.png" group-title="US",BEIN SPORTS XTRA
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nSRqxnX.png" group-title="US",BEIN SPORTS XTRA EN ESPAÑOL
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CI0DxU1.png" group-title="UK",CHANNEL 4
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_channel4/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nTpdfYZ.png" group-title="UK",CHANNEL 5+1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_channel5/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7GVCqJb.png" group-title="UK",iTV1
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_itv1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7GVCqJb.png" group-title="UK",iTV2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_itv2/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7GVCqJb.png" group-title="UK",iTV3
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_itv3/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7GVCqJb.png" group-title="UK",iTV4
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_itv4/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DZFnDeL.png" group-title="UK",BBC ONE
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bbc1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DZFnDeL.png" group-title="UK",BBC TWO
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bbc2/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DZFnDeL.png" group-title="UK",BBC THREE
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/uk_bbc3/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aHZ0ghx.png" group-title="PT",SPORT TV1 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_sporttv1/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aHZ0ghx.png" group-title="PT",SPORT TV2 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_sporttv2/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aHZ0ghx.png" group-title="PT",SPORT TV3 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_sporttv3/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aHZ0ghx.png" group-title="PT",SPORT TV4 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_sporttv4/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aHZ0ghx.png" group-title="PT",SPORT TV5 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_sporttv5/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aHZ0ghx.png" group-title="PT",SPORT TV6 HD
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+#EXTVLCOPT:http-referrer=https://aesport.tv/
+https://liveua.cdnfly.click/pt_sporttv6/tracks-v1a1/mono.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpDort8.png" group-title="KR",스포티비
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://124.222.153.240/kakaotv/get_channel.php?channel=spotv&extension=m3u8&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpDort8.png" group-title="KR",스포티비 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://124.222.153.240/kakaotv/get_channel.php?channel=spotv2&extension=m3u8&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpDort8.png" group-title="KR",스포티비 프라임
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime1&extension=m3u8&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpDort8.png" group-title="KR",스포티비 프라임 2
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime2&extension=m3u8&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gpDort8.png" group-title="KR",스포티비 프라임 플러스
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime&extension=m3u8&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nWCBljc.png" group-title="CN",CCTV 5 体育
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nWCBljc.png" group-title="CN",CCTV 5+ 体育赛事
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nWCBljc.png" group-title="CN",CCTV 16 奥林匹克
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nWCBljc.png" group-title="CN",CCTV 风云足球
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub&stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PPedFje.png" group-title="SK",SPORT 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://88.212.15.47/live/test_sport1_25p/playlist.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PPedFje.png" group-title="SK",SPORT 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://141.94.193.53:80/Sport_1_HD/index.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IuZWlXv.png" group-title="SK",SPORT 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://141.94.193.53:80/Sport_2_HD/index.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QMj4Es1.png" group-title="RO",PRIMA SPORT 1 HD
+#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+https://iron1.xn--x2rw19a.space/puk1/usergenrx0cir27aq.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QMj4Es1.png" group-title="RO",PRIMA SPORT 2 HD
+#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+https://iron1.xn--x2rw19a.space/puk2/usergenrnd0clv03fyt.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QMj4Es1.png" group-title="RO",PRIMA SPORT 3 HD
+#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rJtJDG0.png" group-title="SK",A SPOR HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_1080p.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cysuYfC.png" group-title="SK",ČT SPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://88.212.15.47/live/test_ct_sport_hevc_25p/playlist.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CCYahqg.png" group-title="SK",JOJ ŠPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://88.212.15.47/live/test_joj_sport_hd_hevc/playlist.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EmPlCxt.png" group-title="SK",STVR ŠPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://88.212.15.47/live/test_rtvs_sport_hevc/playlist.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R6acbQD.png" group-title="SK",SETANTA SPORTS 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://85.117.61.84/setanta2/index.m3u8?stream_type=hls&offsetSeconds=0
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R6acbQD.png" group-title="SK",SETANTA SPORTS 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Chromecast) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36
+http://85.117.61.84/setanta3/index.m3u8?stream_type=hls&offsetSeconds=0
